@@ -61,7 +61,7 @@ If you did pair it by accident, fix it like this:
 3. Remove the controller from your computer's Bluetooth list, so it does not connect there instead.
 4. The controller's address stays the same, so your `DS_MAC` value is still correct.
 
-**No second controller?** Once the ESP32 is paired as a keyboard (step 6), it keeps working even when the controller is unpaired. You can move around the PS5 menus with `/key up down left right enter esc` from Telegram, and the controller can then be paired again from the PS5's Bluetooth accessories menu. Keyboard navigation in the PS5 menus has not been tested for every screen.
+**No second controller?** Plug a normal USB keyboard into the PS5 and use it to move around the menus, then pair the controller again from the PS5's Bluetooth accessories menu. This is also how you can pair the ESP32 as a keyboard (step 6) when you have no working controller. If the ESP32 is already paired as a keyboard, you can use it instead with `/key` from Telegram. Keyboard navigation has not been tested on every PS5 screen.
 
 ### 2. Get your PS5's Bluetooth address
 
