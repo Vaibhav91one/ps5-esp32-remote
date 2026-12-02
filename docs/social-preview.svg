@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5fd3cb"/></marker>
+  </defs>
+  <rect width="1280" height="640" fill="#14191b"/>
+  <rect x="0" y="0" width="14" height="640" fill="#5fd3cb"/>
+  <text x="80" y="150" font-size="76" font-weight="700" fill="#e4eaec">PS5 ESP32 Remote</text>
+  <text x="80" y="212" font-size="34" fill="#9aa8ad">Wake your PS5 from a full shutdown and press keys</text>
+  <text x="80" y="256" font-size="34" fill="#9aa8ad">on it from your phone. One ESP32, one Telegram bot.</text>
+
+  <g font-size="24" fill="#e4eaec" text-anchor="middle">
+    <rect x="80" y="360" width="200" height="110" rx="10" fill="#1c2326" stroke="#5d6b70" stroke-width="2"/>
+    <text x="180" y="408" font-weight="600">Phone</text><text x="180" y="442" font-size="19" fill="#9aa8ad">Telegram</text>
+    <rect x="400" y="360" width="200" height="110" rx="10" fill="#1c2326" stroke="#5d6b70" stroke-width="2"/>
+    <text x="500" y="408" font-weight="600">Wi-Fi</text><text x="500" y="442" font-size="19" fill="#9aa8ad">router</text>
+    <rect x="720" y="340" width="200" height="150" rx="10" fill="#1b3533" stroke="#5fd3cb" stroke-width="3"/>
+    <text x="820" y="402" font-weight="700">ESP32</text><text x="820" y="436" font-size="19" fill="#9aa8ad">wake + keyboard</text>
+    <rect x="1040" y="360" width="160" height="110" rx="10" fill="#1c2326" stroke="#5d6b70" stroke-width="2"/>
+    <text x="1120" y="428" font-weight="700">PS5</text>
+  </g>
+  <line x1="280" y1="415" x2="400" y2="415" stroke="#5fd3cb" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="600" y1="415" x2="720" y2="415" stroke="#5fd3cb" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="920" y1="415" x2="1040" y2="415" stroke="#5fd3cb" stroke-width="3" marker-end="url(#a)"/>
+  <text x="980" y="396" font-size="18" fill="#5fd3cb" text-anchor="middle">Bluetooth</text>
+
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="26" fill="#5fd3cb">
+    <text x="80" y="580">/wake   /status   /key   /type</text>
+  </g>
+</svg>

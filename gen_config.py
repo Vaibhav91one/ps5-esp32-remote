@@ -29,7 +29,7 @@ if still_demo:
 if not re.fullmatch(r"\d{5,}", cfg["TG_CHAT_ID"]):
     sys.exit("TG_CHAT_ID must be the numeric chat id (digits only)")
 if not re.fullmatch(r"\d+:[A-Za-z0-9_-]{20,}", cfg["TG_TOKEN"]):
-    sys.exit("TG_TOKEN does not look like a BotFather token (123456789:AA...)")
+    sys.exit("TG_TOKEN does not look like a BotFather token (digits, a colon, then letters and digits)")
 
 def mac_bytes(name):
     parts = re.split(r"[:\-]", cfg[name])

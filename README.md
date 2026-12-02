@@ -72,7 +72,7 @@ That tool shows the PS5's IP and name. Its host id is not the Bluetooth address.
 
 1. In Telegram search for **@BotFather**. Check the blue verified tick, then press **Start**.
 2. Send `/newbot`. Give it a display name, then a username that ends in `bot` (for example `my_ps5_wake_bot`).
-3. BotFather replies with **"Use this token to access the HTTP API"** followed by something like `123456789:AAExampleTokenFromBotFather`. That is your `TG_TOKEN`. Keep it private. If it leaks, send `/revoke` to BotFather to replace it.
+3. BotFather replies with **"Use this token to access the HTTP API"** followed by a string made of digits, a colon and letters or digits. That is your `TG_TOKEN`. Keep it private. If it leaks, send `/revoke` to BotFather to replace it.
 4. Open your new bot (BotFather gives you a `t.me/...` link), press **Start**, and send any message.
 5. Get your chat id. In a browser open `https://api.telegram.org/bot<TOKEN>/getUpdates` with your real token, and find `"chat":{"id":123456789`. That number is `TG_CHAT_ID`. Do this on your own computer, because the URL contains your token.
 
