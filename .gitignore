@@ -1,0 +1,7 @@
+build/
+sdkconfig
+sdkconfig.old
+config.env
+main/config.h
+__pycache__/
+*.pyc
