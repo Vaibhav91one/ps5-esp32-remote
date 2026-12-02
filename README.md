@@ -52,7 +52,16 @@ uv run --with hidapi tools/dualsense_mac.py
 
 It prints something like `DualSense: AA:BB:CC:DD:EE:FF`. If it finds nothing, try another cable: charge-only cables carry no data.
 
-Other ways: macOS **System Settings → Bluetooth → (i)** next to the controller after pairing it, Linux `bluetoothctl devices`, Windows **Device Manager → the controller → Properties → Details → Bluetooth device address**. If you pair the controller with a computer to read it, unpair it afterwards, or it will keep connecting to the computer instead of the PS5.
+> **Do not pair the controller with your computer over Bluetooth to read its address.** A DualSense remembers only one host. Pairing it with a computer replaces the PS5 pairing, and the PS5 then no longer recognises it. The USB method above does not pair anything and is the safe way.
+
+If you did pair it by accident, fix it like this:
+
+1. Reset the controller: with it off, press the small hole on the back with a pin for a few seconds.
+2. Connect it to the PS5 with a USB cable and press the **PS** button. This pairs it with the PS5 again.
+3. Remove the controller from your computer's Bluetooth list, so it does not connect there instead.
+4. The controller's address stays the same, so your `DS_MAC` value is still correct.
+
+**No second controller?** Once the ESP32 is paired as a keyboard (step 6), it keeps working even when the controller is unpaired. You can move around the PS5 menus with `/key up down left right enter esc` from Telegram, and the controller can then be paired again from the PS5's Bluetooth accessories menu. Keyboard navigation in the PS5 menus has not been tested for every screen.
 
 ### 2. Get your PS5's Bluetooth address
 
